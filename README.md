@@ -1,5 +1,5 @@
 # aws-ec2-lab
-Study repository on managing EC2 instances in AWS, including notes, diagrams, and practical examples.
+Repositório de estudos sobre gerenciamento de instâncias EC2 na AWS, incluindo notas, diagramas e exemplos práticos.
 
 # Definição 
 EC2 é o servico de AWS, que fornece servidores em nuvem/instanciados
